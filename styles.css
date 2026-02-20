@@ -1,0 +1,173 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #c4c4c4;
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    width: 1000px;
+    background: #ffffff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/*Header*/
+.header {
+    background: #191970;
+    color: #ffffff;
+    padding: 30px 40px;
+    position: relative;
+}
+
+.header h1 {
+    font-size: 30px;
+    letter-spacing: 2px;
+    font-weight: 500;
+}
+
+.header span {
+    font-size: 20px;
+    color: #c4c4c4;
+}
+
+.header::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    top: 0;
+    height: 100%;
+    width: 40%;
+    background: #062654;
+    clip-path: polygon(20% 0, 100% 0, 100% 100%, 0 100%);
+}
+
+/*Content*/
+.content {
+    padding: 40px;
+}
+
+.title {
+    font-size: 26px;
+    color: #191970;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.description {
+    font-size: 15px;
+    color : black;
+    margin-bottom: 10px;
+}
+
+.section-title {
+    margin: 30px 0 15px;
+    font-weight: 600;
+    font-size: 18px;
+    border-bottom: 5px solid #ff751f;
+    display: inline-block;
+    padding-bottom: 4px;
+    color: #062654;
+}
+
+.section-one {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px 40px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    font-size: 13px;
+}
+
+.form-group label {
+    margin-bottom: 6px;
+    font-weight: 500;
+}
+
+.form-group input {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.radio-btn {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.radio-btn label input[type="radio"] {
+    vertical-align: middle;
+}
+
+.full-width {
+    grid-column: span 2;
+}
+
+.section-two {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px 40px;
+}
+
+/*Signatures
+.signature {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 80px;
+}
+
+.signature div {
+    width: 45%;
+    border-top: 1px solid #333;
+    text-align: center;
+    padding-top: 10px;
+}*/
+
+.submit-btn {
+    width: 50%;
+    background: #191970;
+    color: #ff751f;
+    height: 40px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 15px;
+    cursor: pointer;
+    display: block;
+    margin: 0 auto;
+    border: none;
+    margin-top: 80px;
+
+}
+
+/*Thank you*/
+.thankyou {
+    text-align: right;
+    margin-top: 30px;
+    font-weight: 600;
+    color: #ff751f;
+}
+
+/*footer*/
+
+.footer {
+    background: #f9f9f9;
+    padding: 30px;
+    font-size: 12px;
+    color: #555;
+    border-top: 1px solid #ddd;
+
+}
